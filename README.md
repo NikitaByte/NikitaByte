@@ -3,8 +3,9 @@
 - 👀 I’m interested in game development and 3d modeling
 - 🔭 I’m currently working on [SimpleBox](https://github.com/NikitaByte/SimpleBox) and [JARVIS](https://github.com/NikitaByte/JARVIS)
 - 🌱 I’m currently learning:
-  - SFML multimedia library for С++
-  - JavaScript language
+  - Database, SQL, NoSQL
+  - Operating systems (Ubuntu 24.04, Windows 10 Education)
+  - C#, JavaScript and Python languages
 - 🤝 I’m looking to collaborate on C++/C# or web development projects
 
 ## 💻 Tech Stack:
